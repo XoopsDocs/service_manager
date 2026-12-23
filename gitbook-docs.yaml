@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Service Manager
+  structure:
+    - type: space
+      key: space-service-manager
+      title: XOOPS Service Manager
+      path: service-manager
+      default: true
+      content:
+        directory: ./
